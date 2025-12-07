@@ -1,0 +1,41 @@
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border: none;
+  color: #666;
+  padding: 12px 15px;
+  font-size: 1.1rem;
+}
+
+.input-group .form-control {
+  border: none;
+  padding: 12px 15px;
+  font-size: 1rem;
+}
+
+.input-group .form-control:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.input-group .btn {
+  border: none;
+  border-radius: 0;
+  padding: 12px 15px;
+}
+
+.input-group .btn:hover {
+  background-color: #e9ecef;
+}
+

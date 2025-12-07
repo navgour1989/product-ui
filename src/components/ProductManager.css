@@ -1,0 +1,31 @@
+/* Minimal styles for ProductManager component
+   This file existed as an import in ProductManager.js but was missing, which caused the module-not-found error.
+   Keep styles light and non-invasive so it won't interfere with Bootstrap if present.
+*/
+
+.product-manager {
+  padding: 1rem;
+}
+
+/* Ensure headings have some spacing */
+.product-manager h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+/* Make alert buttons align nicely */
+.product-manager .alert .btn-close {
+  float: right;
+  border: none;
+  background: transparent;
+}
+
+/* Small layout tweaks for form/list spacing */
+.product-manager .product-form {
+  margin-bottom: 1.5rem;
+}
+
+.product-manager .product-list .card {
+  margin-bottom: 1rem;
+}
+
